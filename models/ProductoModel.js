@@ -1,5 +1,5 @@
 // ===== models/ProductoModel.js =====
-import BaseModel from './BaseModel';
+import BaseModel from './BaseModel.js';
 
 class ProductoModel extends BaseModel {
     constructor() {

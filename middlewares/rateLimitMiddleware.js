@@ -1,6 +1,6 @@
 // ===== middleware/rateLimitMiddleware.js =====
 import rateLimit from 'express-rate-limit';
-import { error } from '../views/ResponseView';
+import { error } from '../views/ResponseView.js';
 
 // Rate limiting para API general
 const generalLimiter = rateLimit({

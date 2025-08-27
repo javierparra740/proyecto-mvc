@@ -1,6 +1,6 @@
 // ===== middleware/errorHandler.js =====
-import { error as _error } from '../utils/logger';
-import { error as __error } from '../views/ResponseView';
+import { error as _error } from '../utils/logger.js';
+import { error as __error } from '../views/ResponseView.js';
 
 class ErrorHandler {
     static handle(err, req, res, next) {

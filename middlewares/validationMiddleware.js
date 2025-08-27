@@ -1,5 +1,5 @@
 // ===== middleware/validationMiddleware.js =====
-import { error } from '../views/ResponseView';
+import { error } from '../views/ResponseView.js';
 
 // Middleware para validar campos requeridos
 const validarCamposRequeridos = (camposRequeridos) => {

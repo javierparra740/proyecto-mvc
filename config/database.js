@@ -1,5 +1,5 @@
 // ===== config/database.js =====
-const { MongoClient } = require('mongodb');
+import { MongoClient } from 'mongodb';
 
 class Database {
     constructor() {
@@ -37,4 +37,4 @@ class Database {
 
 // Singleton para la conexión
 const database = new Database();
-module.exports = database;
+export default database;

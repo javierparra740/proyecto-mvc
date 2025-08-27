@@ -1,6 +1,6 @@
 // ===== models/BaseModel.js =====
 import { ObjectId } from 'mongodb';
-import { getDB } from '../config/database';
+import { getDB } from '../config/database.js';
 
 class BaseModel {
     constructor(collectionName) {

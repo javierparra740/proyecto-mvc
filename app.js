@@ -6,15 +6,15 @@ import helmet from 'helmet';
 import compression from 'compression';
 require('dotenv').config();
 
-import { server as _server } from './config/config';
-import { conectar, desconectar } from './config/database';
-import { notFound, handle, handleUncaughtException, handleUnhandledRejection } from './middleware/errorHandler';
-import { generalLimiter } from './middleware/rateLimitMiddleware';
-import { info, error as _error } from './utils/logger';
+import { server as _server } from './config/config.js';
+import { conectar, desconectar } from './config/database.js';
+import { notFound, handle, handleUncaughtException, handleUnhandledRejection } from './middlewares/errorHandler.js';
+import { generalLimiter } from './middlewares/rateLimitMiddleware.js';
+import { info, error as _error } from './utils/logger.js';
 
 // Importar rutas
-import productoRoutes from './routes/productoRoutes';
-import authRoutes from './routes/authRoutes';
+import productoRoutes from './routes/productoRoutes.js';
+import authRoutes from './routes/authRoutes.js';
 
 const app = express();
 

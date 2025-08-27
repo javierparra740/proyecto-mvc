@@ -1,9 +1,8 @@
 // ===== controllers/AuthController.js =====
 import { sign } from 'jsonwebtoken';
-import UsuarioModel from '../models/UsuarioModel';
-import { badRequest, created, unauthorized, success, notFound } from '../utils/ApiResponse';
-import { info } from '../utils/logger';
-import { jwt as _jwt } from '../config/config';
+import { badRequest, created, unauthorized, success, notFound } from '../utils/ApiResponse.js';
+import { info } from '../utils/logger.js';
+import { jwt as _jwt } from '../config/config.js';
 
 class AuthController {
     constructor() {
