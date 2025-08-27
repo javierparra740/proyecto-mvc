@@ -1,9 +1,9 @@
 // ===== routes/authRoutes.js =====
 import { Router } from 'express';
-import AuthController from '../controllers/AuthController';
-import { validarCamposRequeridos, validarTipos } from '../middleware/validationMiddleware';
-import { authenticateToken } from '../middleware/authMiddleware';
-import { authLimiter } from '../middleware/rateLimitMiddleware';
+import AuthController from '../controllers/AuthController.js';
+import { validarCamposRequeridos, validarTipos } from '../middlewares/validationMiddleware.js';
+import { authenticateToken } from '../middlewares/authMiddleware.js';
+import { authLimiter } from '../middlewares/rateLimitMiddleware.js';
 
 const router = Router();
 const authController = new AuthController();

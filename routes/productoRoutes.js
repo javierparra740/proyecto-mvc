@@ -1,6 +1,6 @@
 // ===== routes/productoRoutes.js =====
 import { Router } from 'express';
-import ProductoController from '../controllers/ProductoController';
+import ProductoController from '../controllers/ProductoController.js';
 
 const router = Router();
 const productoController = new ProductoController();
